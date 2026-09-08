@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Chat.css">
+    <title>Matrix Chat</title>
+</head>
+<body>
+    <center>
+        <h1>Welcome in Matrix Chat</h1>
+        <hr>
+        
+        <div id="login-box">
+            <h2>Nick:</h2>
+            <input type="text" id="nickInput" placeholder="Type your's nick..." maxlength="20">
+            <button onclick="joinToChat()">Join</button>
+        </div>
+
+        <div id="chat-box">
+            <div id="messages"></div>
+        </div>   
+        <hr>    
+        <ul>
+            <a href="O_Mnie.html" class="cta-button">Turn back</a>
+        </ul>
+    </center>
+
+    <script src="Chat.js"></script>
+</body>
+</html>
